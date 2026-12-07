@@ -162,8 +162,9 @@ Tích hợp 12 tác vụ xử lý các sự cố Windows thường gặp kèm kh
 3. Mở **SoftUpdate** từ Desktop hoặc Start Menu (xác nhận UAC khi được hỏi).
 
 ### Cách 2: Cập nhật tự động (OTA) từ phiên bản cũ
-- Mở **Cài đặt** (biểu tượng bánh răng góc dưới bên trái) → bấm **Cập nhật** trong mục *Thông tin phần mềm*.
-- SoftUpdate tự động kiểm tra bản phát hành mới nhất từ GitHub, tải bộ cài, **xác thực mã băm SHA-256** và khởi chạy nâng cấp an toàn.
+- **Tự động thông báo:** SoftUpdate tự kiểm tra phiên bản mới trên GitHub ngay sau khi khởi động và định kỳ mỗi **30 phút** (kể cả khi chạy ngầm dưới khay hệ thống). Khi có bản mới, ứng dụng sẽ tự hiển thị hộp thoại thông báo kèm chi tiết thay đổi để bạn bấm **Tải và Cập nhật** ngay.
+- **Kiểm tra thủ công bất cứ lúc nào:** Mở **Cài đặt** (biểu tượng bánh răng góc dưới bên trái) → bấm **Cập nhật** trong mục *Thông tin phần mềm* (hữu ích khi trước đó bạn chọn *Để sau*).
+- Khi xác nhận nâng cấp, SoftUpdate tự động tải bộ cài từ GitHub, **xác thực mã băm SHA-256** và khởi chạy cài đặt an toàn.
 
 ---
 
