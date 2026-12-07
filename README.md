@@ -2,12 +2,12 @@
   <img src="docs/screenshots/logo.png" alt="SoftUpdate Logo" width="96" height="96" />
   <h1>SoftUpdate</h1>
   <p>
-    <strong>Bộ công cụ quản lý, cập nhật phần mềm (Winget GUI), dọn dẹp, tinh chỉnh và sửa chữa cho Windows 10 / 11</strong>
+    <strong>Bộ công cụ quản lý, cập nhật phần mềm (Winget GUI), dọn dẹp, tinh chỉnh và sửa chữa toàn diện cho Windows 10 / 11</strong>
   </p>
 
   <p>
     <a href="https://github.com/Bewbungbu/SoftUpdate/releases">
-      <img src="https://img.shields.io/badge/Version-v2.0.5-22c55e?style=for-the-badge" alt="Version v2.0.5" />
+      <img src="https://img.shields.io/badge/Version-v2.0.6-22c55e?style=for-the-badge" alt="Version v2.0.6" />
     </a>
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64)-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 / 11" />
     <img src="https://img.shields.io/badge/UI-PySide6%20(Qt6)-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6" />
@@ -19,6 +19,7 @@
   <p>
     <a href="#giới-thiệu">Giới thiệu</a> •
     <a href="#tính-năng-chính">Tính năng chính</a> •
+    <a href="#điểm-mới-ở-v206">Điểm mới v2.0.6</a> •
     <a href="#cài-đặt--sử-dụng">Cài đặt & Sử dụng</a> •
     <a href="#tùy-chỉnh--cấu-hình">Cấu hình</a> •
     <a href="#tác-giả">Tác giả</a>
@@ -38,11 +39,28 @@ Thay vì phải cài nhiều phần mềm rời rạc hoặc gõ lệnh thủ c�
 3. **Gỡ cài đặt phần mềm** — Gỡ tiêu chuẩn & Gỡ tận gốc sạch tệp rác, Registry, dịch vụ thừa.
 4. **Bloatware** — Gỡ bỏ & khôi phục ứng dụng UWP / Microsoft Store cài sẵn.
 5. **Dọn dẹp hệ thống** — Bộ máy chuẩn `Winapp2.ini` phân tích chi tiết tệp & Registry trước khi xóa.
-6. **Khởi động (Startup)** — Kiểm soát toàn bộ ứng dụng chạy cùng Windows (Registry, Startup, Task Scheduler).
-7. **Tinh chỉnh Windows** — 64 tinh chỉnh tối ưu hiệu năng, bảo mật, chơi game & giao diện Windows 10/11.
+6. **Khởi động (Startup)** — Kiểm soát ứng dụng chạy cùng Windows kèm đo **CPU / RAM / Ổ đĩa / Mạng** thời gian thực & sắp xếp theo cột.
+7. **Tinh chỉnh Windows** — 65 tinh chỉnh tối ưu hiệu năng, bảo mật, chơi game & giao diện Windows 10/11 (hỗ trợ sao lưu/khôi phục Snapshot HKCU).
 8. **Sửa chữa Windows** — 12 công cụ chẩn đoán & khắc phục lỗi Windows một chạm.
 
-![Giao diện Tổng quan SoftUpdate v2.0.5](docs/screenshots/01_dashboard.png)
+![Giao diện Tổng quan SoftUpdate v2.0.6](docs/screenshots/01_dashboard.png)
+
+---
+
+## Điểm mới ở v2.0.6
+
+- **Tab Khởi động (Startup) giám sát tài nguyên thời gian thực chuẩn Task Manager:**
+  - Hiển thị trực tiếp **CPU, RAM, Ổ đĩa, Mạng** của từng ứng dụng khởi động đang chạy và **tổng % tài nguyên** riêng của nhóm ứng dụng khởi động trên tiêu đề cột.
+  - Hỗ trợ **lọc & sắp xếp tăng/giảm** ngay trên 4 cột tài nguyên (*Cao → Thấp*, *Thấp → Cao*, *Mặc định A-Z*).
+- **Nâng cấp lớn cho Tab Tinh chỉnh Windows (65 tinh chỉnh):**
+  - Bổ sung **sao lưu & khôi phục Snapshot cục bộ** (lưu trọn cả nhánh `HKCU` mà Windows System Restore không bao phủ) song song với System Restore Point.
+  - Sửa và hoàn thiện nhiều tinh chỉnh hệ thống (`Tối ưu đồ họa DirectX`, `Copilot & Recall`, `Pause Updates 2036`, `Take Ownership`, `Power Plans` đa ngôn ngữ, dọn sạch Policy khi tắt để không để lại thông báo *"Được quản lý bởi tổ chức"*).
+  - Nâng cấp **Tắt theo dõi từ NVIDIA** (hỗ trợ cả NVIDIA App mới mà không gây treo ứng dụng) và thêm mới **Tắt theo dõi từ AMD** (giữ nguyên Adrenalin UI, Crash Defender và FreeSync), kèm phân loại tooltip trạng thái `Không có sẵn` rõ ràng theo hãng.
+- **Gia cố bảo mật, độ ổn định & bộ cài:**
+  - Chặn duyệt/xóa qua symlink & NTFS Junction ở Dọn dẹp hệ thống & Gỡ tận gốc; chuẩn hóa quét/dọn Thùng rác qua Shell API; không đụng Event Log `Security`.
+  - Siết bảo mật cập nhật OTA (xác thực đường dẫn repo, chuyển hướng HTTPS, SemVer và tải nguyên tử `.part`); khắc phục triệt để xung đột đa luồng và vòng đời thoát ứng dụng.
+  - Nâng cấp bộ cài Windows x64: nhúng đầy đủ PE Version Info, `AppMutex` tự đóng bản chạy khay hệ thống khi nâng cấp/gỡ bỏ và dọn sạch tác vụ khởi động khi gỡ cài đặt.
+  - Hoàn thiện hiển thị Light/Dark Mode, song ngữ VI/EN và bố cục thẻ tóm tắt Tab Dọn dẹp.
 
 ---
 
@@ -97,10 +115,10 @@ Thay vì phải cài nhiều phần mềm rời rạc hoặc gõ lệnh thủ c�
 
 ---
 
-### 7. Tinh chỉnh Windows (64 tinh chỉnh)
-- Chia làm 2 phân khu **Chung (20 mục)** và **Windows (44 mục, gồm 8 mục riêng Windows 11)** trên 10 nhóm: *Hệ thống, Ổ đĩa, Quyền riêng tư, Ứng dụng, Chơi game, Chế độ nguồn, Cập nhật Windows, Thanh tác vụ, Mở rộng, Tinh chỉnh nâng cao*.
+### 7. Tinh chỉnh Windows (65 tinh chỉnh)
+- Chia làm 2 phân khu **Chung (21 mục)** và **Windows (44 mục, gồm các mục chuyên biệt Windows 10 / 11)** trên 10 nhóm: *Hệ thống, Ổ đĩa, Quyền riêng tư, Ứng dụng, Chơi game, Chế độ nguồn, Cập nhật Windows, Thanh tác vụ, Mở rộng, Tinh chỉnh nâng cao*.
 - Phân cấp 3 mức rủi ro trực quan bằng chấm màu (🟢 **An toàn** · 🟠 **Tùy nhu cầu** · 🔴 **Cẩn trọng**) kèm tooltip mô tả chi tiết cho từng mục.
-- Tích hợp sẵn **Sao lưu (Tạo điểm khôi phục hệ thống)**, **Khôi phục (System Restore)** và **Mặc định (Đặt lại chuẩn gốc Windows 10/11)**.
+- Tích hợp sẵn **Sao lưu (System Restore + Snapshot HKCU/HKLM)**, **Khôi phục (Snapshot / System Restore)** và **Mặc định (Đặt lại chuẩn gốc Windows 10/11)**.
 
 ![Tab Tinh chỉnh Windows](docs/screenshots/07_tweaks.png)
 
@@ -139,7 +157,7 @@ Tích hợp 12 tác vụ xử lý các sự cố Windows thường gặp kèm kh
 ## Cài đặt & Sử dụng
 
 ### Cách 1: Cài đặt nhanh bằng bộ cài (Khuyên dùng)
-1. Truy cập mục **[Releases](https://github.com/Bewbungbu/SoftUpdate/releases/latest)** và tải tệp **`SoftUpdate_Setup_v2.0.5.exe`**.
+1. Truy cập mục **[Releases](https://github.com/Bewbungbu/SoftUpdate/releases/latest)** và tải tệp **`SoftUpdate_Setup_v2.0.6.exe`**.
 2. Chạy trình cài đặt và làm theo hướng dẫn trên màn hình.
 3. Mở **SoftUpdate** từ Desktop hoặc Start Menu (xác nhận UAC khi được hỏi).
 
@@ -159,6 +177,9 @@ Tích hợp 12 tác vụ xử lý các sự cố Windows thường gặp kèm kh
   - Bật/tắt **Thu gọn xuống khay hệ thống (System Tray)**.
   - Thiết lập **Lịch quét tự động** (*Hàng ngày* / *Hàng tuần* / *Hàng tháng* / *Tắt*).
   - Kiểm tra **Cập nhật ứng dụng (OTA)** trực tiếp từ GitHub.
+
+> [!TIP]
+> Nhấn tổ hợp phím **`Ctrl + Shift + L`** bất cứ lúc nào để mở cửa sổ **Nhật ký hoạt động (Logs)** phục vụ kiểm tra chi tiết quá trình cập nhật, dọn dẹp hoặc sửa lỗi.
 
 ![Giao diện Sáng và Hộp thoại Cài đặt hệ thống](docs/screenshots/09_settings_light.png)
 
