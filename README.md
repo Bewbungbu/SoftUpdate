@@ -19,7 +19,6 @@
   <p>
     <a href="#giới-thiệu">Giới thiệu</a> •
     <a href="#tính-năng-chính">Tính năng chính</a> •
-    <a href="#điểm-mới-ở-v207">Điểm mới v2.0.7</a> •
     <a href="#cài-đặt--sử-dụng">Cài đặt & Sử dụng</a> •
     <a href="#tùy-chỉnh--cấu-hình">Cấu hình</a> •
     <a href="#tác-giả">Tác giả</a>
@@ -44,38 +43,6 @@ Thay vì phải cài nhiều phần mềm rời rạc hoặc gõ lệnh thủ c�
 8. **Sửa chữa Windows** — 12 công cụ chẩn đoán & khắc phục lỗi Windows một chạm.
 
 ![Giao diện Tổng quan SoftUpdate v2.0.7](docs/screenshots/01_dashboard.png)
-
----
-
-## Điểm mới ở v2.0.7
-
-- **Đo nhiệt độ & công suất CPU theo thời gian thực (tùy chọn PawnIO WHQL):**
-  - Bổ sung tùy chọn **Hiển thị nhiệt độ & công suất CPU (PawnIO)** trong *Cài đặt* (mặc định tắt — khi tắt sẽ ẩn hoàn toàn để giữ ứng dụng gọn nhẹ).
-  - Hỗ trợ tải và cài đặt tự động trình điều khiển mã nguồn mở **PawnIO** (ký số Microsoft WHQL) trực tiếp từ GitHub chính thức (kèm xác thực chữ ký số Authenticode) cùng module `IntelMSR` / `AMDFamily17` cho CPU Intel & AMD Ryzen.
-  - Hiển thị nhiệt độ (`°C`) và công suất tiêu thụ (`W`) ngay trong vòng CPU trên Dashboard, đồng bộ trực quan với vòng GPU.
-- **Tooltip thông số chi tiết phần cứng cho CPU & GPU (đồng bộ với RAM):**
-  - Rê chuột vào tên **CPU** hiển thị Hãng sản xuất, Bộ xử lý, Nhân/Luồng, Xung nhịp cơ bản, Xung nhịp tối đa (khi bật PawnIO), Bộ nhớ đệm L2/L3 và Kiến trúc.
-  - Rê chuột vào tên **GPU** hiển thị Hãng sản xuất, Loại iGPU/dGPU, VRAM, Phiên bản & ngày Driver, Giao tiếp PCIe & TDP, Xung tối đa GPU/VRAM và Độ phân giải màn hình (tự cập nhật khi chuyển đổi nhiều GPU).
-- **Sửa lỗi nâng cấp bộ cài & cải thiện hộp thoại tải cập nhật:**
-  - Bộ cài Windows tự động dọn sạch khóa Gỡ cài đặt cũ (`SoftUpdate_is1` từ `<= v2.0.5`) khi nâng cấp lên bản mới để không bị tách thành 2 mục trong Gỡ cài đặt (giữ nguyên toàn bộ cài đặt, Snapshot và tác vụ khởi động).
-  - Đồng bộ giao diện Dark/Light và căn giữa số `%` trên cửa sổ tiến trình tải cập nhật OTA & PawnIO; khắc phục lỗi cửa sổ tiến trình còn đè lên hộp thoại thông báo hoàn tất.
-
----
-
-### Điểm nổi bật từ v2.0.6
-
-- **Tab Khởi động (Startup) giám sát tài nguyên thời gian thực chuẩn Task Manager:**
-  - Hiển thị trực tiếp **CPU, RAM, Ổ đĩa, Mạng** của từng ứng dụng khởi động đang chạy và **tổng % tài nguyên** riêng của nhóm ứng dụng khởi động trên tiêu đề cột.
-  - Hỗ trợ **lọc & sắp xếp tăng/giảm** ngay trên 4 cột tài nguyên (*Cao → Thấp*, *Thấp → Cao*, *Mặc định A-Z*).
-- **Nâng cấp lớn cho Tab Tinh chỉnh Windows (65 tinh chỉnh):**
-  - Bổ sung **sao lưu & khôi phục Snapshot cục bộ** (lưu trọn cả nhánh `HKCU` mà Windows System Restore không bao phủ) song song với System Restore Point.
-  - Sửa và hoàn thiện nhiều tinh chỉnh hệ thống (`Tối ưu đồ họa DirectX`, `Copilot & Recall`, `Pause Updates 2036`, `Take Ownership`, `Power Plans` đa ngôn ngữ, dọn sạch Policy khi tắt để không để lại thông báo *"Được quản lý bởi tổ chức"*).
-  - Nâng cấp **Tắt theo dõi từ NVIDIA** (hỗ trợ cả NVIDIA App mới mà không gây treo ứng dụng) và thêm mới **Tắt theo dõi từ AMD** (giữ nguyên Adrenalin UI, Crash Defender và FreeSync), kèm phân loại tooltip trạng thái `Không có sẵn` rõ ràng theo hãng.
-- **Gia cố bảo mật, độ ổn định & bộ cài:**
-  - Chặn duyệt/xóa qua symlink & NTFS Junction ở Dọn dẹp hệ thống & Gỡ tận gốc; chuẩn hóa quét/dọn Thùng rác qua Shell API; không đụng Event Log `Security`.
-  - Siết bảo mật cập nhật OTA (xác thực đường dẫn repo, chuyển hướng HTTPS, SemVer và tải nguyên tử `.part`); khắc phục triệt để xung đột đa luồng và vòng đời thoát ứng dụng.
-  - Nâng cấp bộ cài Windows x64: nhúng đầy đủ PE Version Info, `AppMutex` tự đóng bản chạy khay hệ thống khi nâng cấp/gỡ bỏ và dọn sạch tác vụ khởi động khi gỡ cài đặt.
-  - Hoàn thiện hiển thị Light/Dark Mode, song ngữ VI/EN và bố cục thẻ tóm tắt Tab Dọn dẹp.
 
 ---
 
