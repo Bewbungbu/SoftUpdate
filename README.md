@@ -7,7 +7,7 @@
 
   <p>
     <a href="https://github.com/Bewbungbu/SoftUpdate/releases">
-      <img src="https://img.shields.io/badge/Version-v2.0.6-22c55e?style=for-the-badge" alt="Version v2.0.6" />
+      <img src="https://img.shields.io/badge/Version-v2.0.7-22c55e?style=for-the-badge" alt="Version v2.0.7" />
     </a>
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64)-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 / 11" />
     <img src="https://img.shields.io/badge/UI-PySide6%20(Qt6)-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6" />
@@ -19,7 +19,7 @@
   <p>
     <a href="#giới-thiệu">Giới thiệu</a> •
     <a href="#tính-năng-chính">Tính năng chính</a> •
-    <a href="#điểm-mới-ở-v206">Điểm mới v2.0.6</a> •
+    <a href="#điểm-mới-ở-v207">Điểm mới v2.0.7</a> •
     <a href="#cài-đặt--sử-dụng">Cài đặt & Sử dụng</a> •
     <a href="#tùy-chỉnh--cấu-hình">Cấu hình</a> •
     <a href="#tác-giả">Tác giả</a>
@@ -43,11 +43,26 @@ Thay vì phải cài nhiều phần mềm rời rạc hoặc gõ lệnh thủ c�
 7. **Tinh chỉnh Windows** — 65 tinh chỉnh tối ưu hiệu năng, bảo mật, chơi game & giao diện Windows 10/11 (hỗ trợ sao lưu/khôi phục Snapshot HKCU).
 8. **Sửa chữa Windows** — 12 công cụ chẩn đoán & khắc phục lỗi Windows một chạm.
 
-![Giao diện Tổng quan SoftUpdate v2.0.6](docs/screenshots/01_dashboard.png)
+![Giao diện Tổng quan SoftUpdate v2.0.7](docs/screenshots/01_dashboard.png)
 
 ---
 
-## Điểm mới ở v2.0.6
+## Điểm mới ở v2.0.7
+
+- **Đo nhiệt độ & công suất CPU theo thời gian thực (tùy chọn PawnIO WHQL):**
+  - Bổ sung tùy chọn **Hiển thị nhiệt độ & công suất CPU (PawnIO)** trong *Cài đặt* (mặc định tắt — khi tắt sẽ ẩn hoàn toàn để giữ ứng dụng gọn nhẹ).
+  - Hỗ trợ tải và cài đặt tự động trình điều khiển mã nguồn mở **PawnIO** (ký số Microsoft WHQL) trực tiếp từ GitHub chính thức (kèm xác thực chữ ký số Authenticode) cùng module `IntelMSR` / `AMDFamily17` cho CPU Intel & AMD Ryzen.
+  - Hiển thị nhiệt độ (`°C`) và công suất tiêu thụ (`W`) ngay trong vòng CPU trên Dashboard, đồng bộ trực quan với vòng GPU.
+- **Tooltip thông số chi tiết phần cứng cho CPU & GPU (đồng bộ với RAM):**
+  - Rê chuột vào tên **CPU** hiển thị Hãng sản xuất, Bộ xử lý, Nhân/Luồng, Xung nhịp cơ bản, Xung nhịp tối đa (khi bật PawnIO), Bộ nhớ đệm L2/L3 và Kiến trúc.
+  - Rê chuột vào tên **GPU** hiển thị Hãng sản xuất, Loại iGPU/dGPU, VRAM, Phiên bản & ngày Driver, Giao tiếp PCIe & TDP, Xung tối đa GPU/VRAM và Độ phân giải màn hình (tự cập nhật khi chuyển đổi nhiều GPU).
+- **Sửa lỗi nâng cấp bộ cài & cải thiện hộp thoại tải cập nhật:**
+  - Bộ cài Windows tự động dọn sạch khóa Gỡ cài đặt cũ (`SoftUpdate_is1` từ `<= v2.0.5`) khi nâng cấp lên bản mới để không bị tách thành 2 mục trong Gỡ cài đặt (giữ nguyên toàn bộ cài đặt, Snapshot và tác vụ khởi động).
+  - Đồng bộ giao diện Dark/Light và căn giữa số `%` trên cửa sổ tiến trình tải cập nhật OTA & PawnIO; khắc phục lỗi cửa sổ tiến trình còn đè lên hộp thoại thông báo hoàn tất.
+
+---
+
+### Điểm nổi bật từ v2.0.6
 
 - **Tab Khởi động (Startup) giám sát tài nguyên thời gian thực chuẩn Task Manager:**
   - Hiển thị trực tiếp **CPU, RAM, Ổ đĩa, Mạng** của từng ứng dụng khởi động đang chạy và **tổng % tài nguyên** riêng của nhóm ứng dụng khởi động trên tiêu đề cột.
@@ -67,7 +82,8 @@ Thay vì phải cài nhiều phần mềm rời rạc hoặc gõ lệnh thủ c�
 ## Tính năng chính
 
 ### 1. Tổng quan hệ thống (Dashboard)
-- Theo dõi trực quan **CPU, RAM, GPU** (hỗ trợ chuyển đổi nhiều GPU, hiển thị nhiệt độ, công suất, VRAM), **Lưu lượng mạng** (Download / Upload / Ping) và **Ổ đĩa nội bộ** theo thời gian thực.
+- Theo dõi trực quan **CPU** (tùy chọn hiển thị nhiệt độ & công suất `W` qua PawnIO WHQL), **RAM**, **GPU** (hỗ trợ chuyển đổi nhiều GPU, hiển thị nhiệt độ, công suất, VRAM), **Lưu lượng mạng** (Download / Upload / Ping) và **Ổ đĩa nội bộ** theo thời gian thực.
+- Rê chuột vào nhãn tên **CPU, RAM, GPU** để xem tooltip thông số phần cứng chi tiết (Nhân/Luồng, Xung cơ bản & tối đa, Cache L2/L3, chuẩn DDR/MHz/Kênh RAM, Driver/PCIe/TDP/Xung tối đa GPU).
 - Tự động tạm dừng luồng giám sát và giải phóng RAM khi ẩn xuống khay hệ thống hoặc chuyển sang tab khác.
 
 ---
@@ -157,7 +173,7 @@ Tích hợp 12 tác vụ xử lý các sự cố Windows thường gặp kèm kh
 ## Cài đặt & Sử dụng
 
 ### Cách 1: Cài đặt nhanh bằng bộ cài (Khuyên dùng)
-1. Truy cập mục **[Releases](https://github.com/Bewbungbu/SoftUpdate/releases/latest)** và tải tệp **`SoftUpdate_Setup_v2.0.6.exe`**.
+1. Truy cập mục **[Releases](https://github.com/Bewbungbu/SoftUpdate/releases/latest)** và tải tệp **`SoftUpdate_Setup_v2.0.7.exe`**.
 2. Chạy trình cài đặt và làm theo hướng dẫn trên màn hình.
 3. Mở **SoftUpdate** từ Desktop hoặc Start Menu (xác nhận UAC khi được hỏi).
 
@@ -177,6 +193,7 @@ Tích hợp 12 tác vụ xử lý các sự cố Windows thường gặp kèm kh
   - Bật/tắt **Khởi động cùng Windows** (qua Task Scheduler, chạy ngầm không bật UAC lặp lại).
   - Bật/tắt **Thu gọn xuống khay hệ thống (System Tray)**.
   - Thiết lập **Lịch quét tự động** (*Hàng ngày* / *Hàng tuần* / *Hàng tháng* / *Tắt*).
+  - Bật/tắt **Hiển thị nhiệt độ & công suất CPU (PawnIO)** (tùy chọn cài driver WHQL chính thức để đo `°C`, `W` và xung Turbo tối đa của CPU).
   - Kiểm tra **Cập nhật ứng dụng (OTA)** trực tiếp từ GitHub.
 
 > [!TIP]
