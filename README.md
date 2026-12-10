@@ -2,12 +2,12 @@
   <img src="docs/screenshots/logo.png" alt="SoftUpdate Logo" width="96" height="96" />
   <h1>SoftUpdate</h1>
   <p>
-    <strong>Bộ công cụ quản lý, cập nhật phần mềm (Winget GUI), dọn dẹp, tinh chỉnh và sửa chữa toàn diện cho Windows 10 / 11</strong>
+    <strong>Bộ công cụ quản lý, cập nhật phần mềm (Winget GUI), dọn dẹp, tinh chỉnh và sửa chữa hệ thống cho Windows 10 / 11</strong>
   </p>
 
   <p>
     <a href="https://github.com/Bewbungbu/SoftUpdate/releases">
-      <img src="https://img.shields.io/badge/Version-v2.0.7-22c55e?style=for-the-badge" alt="Version v2.0.7" />
+      <img src="https://img.shields.io/badge/Version-v2.0.8-22c55e?style=for-the-badge" alt="Version v2.0.8" />
     </a>
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64)-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 / 11" />
     <img src="https://img.shields.io/badge/UI-PySide6%20(Qt6)-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6" />
@@ -42,7 +42,7 @@ Thay vì phải cài nhiều phần mềm rời rạc hoặc gõ lệnh thủ c�
 7. **Tinh chỉnh Windows** — 65 tinh chỉnh tối ưu hiệu năng, bảo mật, chơi game & giao diện Windows 10/11 (hỗ trợ sao lưu/khôi phục Snapshot HKCU).
 8. **Sửa chữa Windows** — 12 công cụ chẩn đoán & khắc phục lỗi Windows một chạm.
 
-![Giao diện Tổng quan SoftUpdate v2.0.7](docs/screenshots/01_dashboard.png)
+![Giao diện Tổng quan SoftUpdate v2.0.8](docs/screenshots/01_dashboard.png)
 
 ---
 
@@ -140,7 +140,7 @@ Tích hợp 12 tác vụ xử lý các sự cố Windows thường gặp kèm kh
 ## Cài đặt & Sử dụng
 
 ### Cách 1: Cài đặt nhanh bằng bộ cài (Khuyên dùng)
-1. Truy cập mục **[Releases](https://github.com/Bewbungbu/SoftUpdate/releases/latest)** và tải tệp **`SoftUpdate_Setup_v2.0.7.exe`**.
+1. Truy cập mục **[Releases](https://github.com/Bewbungbu/SoftUpdate/releases/latest)** và tải tệp **`SoftUpdate_Setup_v2.0.8.exe`**.
 2. Chạy trình cài đặt và làm theo hướng dẫn trên màn hình.
 3. Mở **SoftUpdate** từ Desktop hoặc Start Menu (xác nhận UAC khi được hỏi).
 
@@ -153,7 +153,8 @@ Tích hợp 12 tác vụ xử lý các sự cố Windows thường gặp kèm kh
 
 ## Tùy chỉnh & Cấu hình
 
-Ở góc dưới thanh điều hướng bên trái có 3 nút điều khiển nhanh:
+Ở thanh điều hướng bên trái (bấm vào **Logo** phía trên cùng để mở nhanh kho lưu trữ GitHub), góc dưới gồm biểu tượng trạng thái quyền và 3 nút điều khiển nhanh:
+- **Trạng thái quyền (`🛡️`):** Hiển thị trực quan ứng dụng đang chạy ở **Quyền quản trị (Administrator)** hay **Quyền người dùng**.
 - **Chuyển giao diện (`🌙` / `☀️` / `💻`):** Chuyển đổi tức thì giữa **Tối (Dark)**, **Sáng (Light)** và **Theo hệ thống (System)**.
 - **Đổi ngôn ngữ (`VI` / `EN`):** Chuyển đổi song ngữ **Tiếng Việt ↔ Tiếng Anh** toàn bộ ứng dụng không cần khởi động lại.
 - **Cài đặt (`⚙`):**
