@@ -7,7 +7,7 @@
 
   <p>
     <a href="https://github.com/Bewbungbu/SoftUpdate/releases">
-      <img src="https://img.shields.io/badge/Version-v2.0.8-22c55e?style=for-the-badge" alt="Version v2.0.8" />
+      <img src="https://img.shields.io/badge/Version-v2.0.9-22c55e?style=for-the-badge" alt="Version v2.0.9" />
     </a>
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64)-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 / 11" />
     <img src="https://img.shields.io/badge/UI-PySide6%20(Qt6)-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6" />
@@ -29,7 +29,7 @@
 
 ## Giới thiệu
 
-**SoftUpdate** là ứng dụng tiện ích hệ thống tất-cả-trong-một (All-in-One) dành cho **Windows 10 & Windows 11**, được thiết kế gọn nhẹ, hiện đại với giao diện Tối/Sáng và hỗ trợ song ngữ **Tiếng Việt / Tiếng Anh**.
+**SoftUpdate** là ứng dụng tiện ích hệ thống dành cho **Windows 10 & Windows 11**, được thiết kế gọn nhẹ, hiện đại với giao diện Tối/Sáng và hỗ trợ song ngữ **Tiếng Việt / Tiếng Anh**.
 
 Thay vì phải cài nhiều phần mềm rời rạc hoặc gõ lệnh thủ công, SoftUpdate tích hợp trọn bộ **8 phân hệ cốt lõi** trong một cửa sổ duy nhất:
 
@@ -42,7 +42,7 @@ Thay vì phải cài nhiều phần mềm rời rạc hoặc gõ lệnh thủ c�
 7. **Tinh chỉnh Windows** — 65 tinh chỉnh tối ưu hiệu năng, bảo mật, chơi game & giao diện Windows 10/11 (hỗ trợ sao lưu/khôi phục Snapshot HKCU).
 8. **Sửa chữa Windows** — 12 công cụ chẩn đoán & khắc phục lỗi Windows một chạm.
 
-![Giao diện Tổng quan SoftUpdate v2.0.8](docs/screenshots/01_dashboard.png)
+![Giao diện Tổng quan SoftUpdate v2.0.9](docs/screenshots/01_dashboard.png)
 
 ---
 
@@ -83,7 +83,7 @@ Thay vì phải cài nhiều phần mềm rời rạc hoặc gõ lệnh thủ c�
 ---
 
 ### 5. Dọn dẹp hệ thống (System Cleaner)
-- Động cơ quét tương thích chuẩn **`Winapp2.ini`** với hàng trăm quy tắc dọn dẹp theo danh mục (Windows, Trình duyệt, Ứng dụng, Trò chơi, Đa phương tiện, Tiện ích...).
+- Động cơ quét tương thích chuẩn **`Winapp2.ini`** (4,100+ quy tắc, gồm cả nhóm *Công cụ lập trình*) kết hợp **`Winsys.ini`** (15 trình dọn hệ thống sâu qua Windows COM `VolumeCaches` cho `Windows.old`, `WinSxS`, gói Driver cũ...).
 - Tìm kiếm nhanh danh mục, thao tác chọn mặc định an toàn, phân tích dung lượng có thể giải phóng và **xem chi tiết từng tệp / khóa Registry** trước khi quyết định xóa.
 
 ![Tab Dọn dẹp hệ thống](docs/screenshots/05_cleaner.png)
@@ -140,7 +140,7 @@ Tích hợp 12 tác vụ xử lý các sự cố Windows thường gặp kèm kh
 ## Cài đặt & Sử dụng
 
 ### Cách 1: Cài đặt nhanh bằng bộ cài (Khuyên dùng)
-1. Truy cập mục **[Releases](https://github.com/Bewbungbu/SoftUpdate/releases/latest)** và tải tệp **`SoftUpdate_Setup_v2.0.8.exe`**.
+1. Truy cập mục **[Releases](https://github.com/Bewbungbu/SoftUpdate/releases/latest)** và tải tệp **`SoftUpdate_Setup_v2.0.9.exe`**.
 2. Chạy trình cài đặt và làm theo hướng dẫn trên màn hình.
 3. Mở **SoftUpdate** từ Desktop hoặc Start Menu (xác nhận UAC khi được hỏi).
 
